@@ -1,2 +1,2 @@
 # agile-personal-planner
-for studing
+Персональный Git для планирования
